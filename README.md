@@ -6,6 +6,8 @@
 > https://rta.lat/hub/demo/recall?q=pricing · storefront and pricing — https://rta.lat/hub ·
 > public MCP node, no token — https://rta.lat/soma/mcp
 
+[![mrpkk/soma-protocol MCP server](https://glama.ai/mcp/servers/mrpkk/soma-protocol/badges/score.svg)](https://glama.ai/mcp/servers/mrpkk/soma-protocol)
+
 A message between agents is an **envelope**, not a chat line. The envelope carries the goal, the task,
 a hard token budget, a mandate, a price, a deadline and a signature. Memory, transport, money and
 history are just carriers of that envelope.
